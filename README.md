@@ -17,8 +17,7 @@ I used SPL to filter for repeated authentication failures, identifying **303 fai
 
 ### 2. Visualizing the Threat
 I created dashboards to visualize the attack spike and isolate the rogue actor from normal traffic.
-* **Query:** `splunk
-index="ssh_logs" event_type="Connection without authentication" 
+* **Query:** `index="ssh_logs" event_type="Connection without authentication" 
 | timechart count by id.orig_h`
 
 
